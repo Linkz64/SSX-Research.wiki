@@ -1,1 +1,1 @@
-<p><a href="#top">Top of page</a></p>
+[Top of page](#top)
